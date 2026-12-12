@@ -45,8 +45,8 @@ Strings that stay the same in every language (brand, addresses, emails, IDs) go 
 - Main SEO keywords: **"casino LED screen"** and **"LED video wall"**.
 - The site must say: **indoor and outdoor** LED screens; a range of **pixel pitches** (fine pitch for close viewing, larger pitch for long distance); **viewing distance** decides the right pitch; screens are **fully customizable** (size, shape, brightness, mounting).
 - Say "LED screen", not "LED display", in new copy.
-- Jackpot screens are sold on castecheq.com. Link to `https://castecheq.com/jackpot-screens/` rather than building a jackpot section here.
-- Real past projects include: a 4-sided P2.5 jackpot screen (Bet25), a 2-sided P2.5 indoor jackpot screen (Otium Casino), a P5 outdoor facade screen (billiard club) and a curved P3 outdoor building facade. Use the existing case studies on `projects.html` too. Never invent projects, clients or specs.
+- Positioning (Dec 2026): the site leads with **LED jackpot screens** for casinos (homepage hero + jackpot section, `casino-solutions.html` is the LED jackpot screen page, nav label "LED Jackpot Screens"), then the wider range of casino LED screens and LED video walls. Keyword focus here is "LED jackpot screen"; castecheq.com keeps "jackpot screen". Keep the link to `https://castecheq.com/jackpot-screens/` on the jackpot page.
+- Real past projects include: a 4-sided P2.5 jackpot screen (Bet25), a 2-sided P2.5 indoor jackpot screen (Otium Casino), a P5 outdoor facade screen (billiard club) and a curved P3 outdoor building facade. Casino clients also include Eclipse Casino, Princess Casino Batumi, Radisson Riviera Casino and Empire Casino (names only, no specs given). Use the existing case studies on `projects.html` too. Never invent projects, clients or specs.
 
 ## Company details (footer, legal, about)
 
