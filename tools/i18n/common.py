@@ -5,7 +5,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 LANGS = ["cs", "de", "fr", "ru"]
 LANG_NAMES = {"en": "English", "cs": "Čeština", "de": "Deutsch", "fr": "Français", "ru": "Русский"}
-SKIP_PAGES = {"privacy.html", "terms.html"}
+SKIP_PAGES = {"privacy.html", "terms.html", "screen-designer.html"}  # screen-designer: EN preview until approved
 ATTRS = ("alt", "title", "aria-label", "placeholder", "data-caption")
 
 def pages():
