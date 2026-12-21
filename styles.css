@@ -227,3 +227,16 @@ html:not([lang="en"]) .hero-overlay :is(h1,h2){font-size:clamp(2.6rem,5vw,5.2rem
 .designer .btn-dark:hover{background:#244466}
 .designer .designer-stage{background:#06101a;box-shadow:0 18px 50px #0008}
 .designer .designer-guide .eyebrow{color:var(--gold)}
+/* Inner page heroes (Dec 2026): photo shown whole, centred, never cropped or enlarged; text on the left */
+.product-hero{height:auto!important;min-height:0;align-items:stretch}
+.product-hero::after{background:linear-gradient(90deg,#061523 0%,#0a1725 55%,#0d2236 100%)!important}
+.product-hero .product-hero-bg{position:absolute;z-index:1;top:118px;bottom:34px;left:auto;right:max(16px,calc((100% - 1240px)/2));width:min(52%,680px);background-size:contain!important;background-position:center!important;background-repeat:no-repeat!important;background-color:transparent!important;filter:drop-shadow(0 18px 40px #0009)}
+.product-hero .product-hero-content{min-height:560px!important;justify-content:center!important;padding-top:110px!important;padding-bottom:40px!important;order:0}
+.product-hero .product-hero-content h1{max-width:min(46%,560px)!important;font-size:clamp(2.3rem,3.6vw,3.6rem)!important;line-height:1.08}
+.product-hero .product-hero-content>p:not(.eyebrow){max-width:min(44%,470px)!important}
+@media(max-width:900px){
+ .product-hero{flex-direction:column}
+ .product-hero .product-hero-bg{position:relative;order:2;top:auto;bottom:auto;right:auto;width:auto;height:min(62vw,360px);margin:0 16px 30px}
+ .product-hero .product-hero-content{min-height:0!important;padding-top:100px!important;padding-bottom:22px!important}
+ .product-hero .product-hero-content h1,.product-hero .product-hero-content>p:not(.eyebrow){max-width:100%!important}
+}
