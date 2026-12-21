@@ -196,3 +196,16 @@ html:not([lang="en"]) .hero-overlay :is(h1,h2){font-size:clamp(2.6rem,5vw,5.2rem
 @media(max-width:760px){.hero-design{top:calc(71px + 64px);font-size:13px;padding:11px 18px}}
 .designer-stage canvas{max-height:78vh;width:auto;max-width:100%;margin:auto}
 .designer-file-own[hidden]{display:none!important}
+/* Designer: photo on top, controls below (Dec 2026) */
+.designer .designer-grid{display:block}
+.designer .designer-panel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 34px;align-items:start}
+.designer .designer-panel h2.designer-step{margin-top:0}
+.designer-guide{background:#fff;border:1px solid #e2e7eb;border-radius:6px;padding:22px 26px;margin-bottom:22px}
+.designer-guide .eyebrow{margin:0 0 10px}
+.designer-guide ol{margin:0;padding-left:20px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 28px;font-size:14px;line-height:1.55;color:var(--muted-ink)}
+.designer-guide strong{color:var(--navy)}
+.designer .designer-stage{position:sticky;top:0;z-index:6;margin-bottom:26px;padding:8px}
+.designer .designer-stage canvas{max-height:52vh;width:auto;max-width:100%;margin:auto}
+@media(max-width:1000px){.designer-guide ol{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.designer .designer-panel{grid-template-columns:1fr}.designer .designer-col+.designer-col{margin-top:28px}.designer .designer-stage canvas{max-height:38vh}}
+@media(max-width:560px){.designer-guide ol{grid-template-columns:1fr}}
