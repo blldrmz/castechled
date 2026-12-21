@@ -158,3 +158,11 @@ html:not([lang="en"]) .hero-overlay :is(h1,h2){font-size:clamp(2.6rem,5vw,5.2rem
 .hero-slide::before{z-index:1}
 @media(max-width:760px){.hero .hero-slide{top:71px}}
 .hero-slide:has(.hero-video)::before{background-color:transparent!important}
+/* Hero text at bottom-left so the photo shows (Dec 2026) */
+.hero-slide{align-items:flex-end}
+.hero-overlay{padding-bottom:108px;margin-bottom:0;margin-top:auto}
+.hero-overlay :is(h1,h2){font-size:clamp(2.1rem,3.6vw,3.4rem);max-width:620px;margin:12px 0 12px}
+.hero-copy{font-size:16px;line-height:1.6;max-width:520px;margin-bottom:0}
+.hero-buttons{margin-top:20px}
+.hero-slide::before,.hero-slide.is-active::before{background-image:linear-gradient(0deg,rgba(4,13,23,.95) 0,rgba(4,13,23,.7) 30%,rgba(4,13,23,0) 58%),linear-gradient(90deg,rgba(4,13,23,.6) 0,rgba(4,13,23,0) 50%),var(--hero-image)!important}
+@media(max-width:760px){.hero-overlay{padding-bottom:96px}.hero-overlay :is(h1,h2){font-size:clamp(1.9rem,8.5vw,2.6rem)}.hero-copy{font-size:14px}}
